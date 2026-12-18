@@ -26,7 +26,7 @@ const Reader = () => {
             <h2>{upload.title} - Chapter {chapter.chapterNumber}</h2>
             <div className="pdf-viewer">
                 <iframe
-                    src={`http://localhost:5000/uploads/${chapter.pdfFile}`}
+                    src={chapter.pdfFile}
                     width="100%"
                     height="600px"
                     title="Chapter PDF"
